@@ -3,9 +3,9 @@ Backend developer
 
 🛠️ Tech Stack
 - Golang ❤️
-- SQL
 - PostgreSQL
 - Docker
 - OVN/OVS
+- Python for analytics (pandas, Plotly)
 
 *Linux environments are where development feels most natural*
